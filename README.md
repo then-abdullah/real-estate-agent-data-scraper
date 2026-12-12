@@ -1,8 +1,5 @@
 # real-estate-agent-data-scraper
 Python-based real estate agent data extraction project using DrissionPage and BeautifulSoup. Collects publicly available agent information and exports structured data into CSV and JSON files.
-## Real Estate Agent Data Scraper
-
-A Python-based web scraping project designed to collect and organize publicly available real estate agent information from online directories.
 
 ### Project Overview
 
